@@ -1,0 +1,4892 @@
+[
+  {
+    "subject": "OpenAI Global, LLC",
+    "predicate": "BASED_IN",
+    "object": "San Francisco",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "FOUNDED_BY",
+    "object": "Elon Musk",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "FOUNDED_BY",
+    "object": "Sam Altman",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "FOUNDED_BY",
+    "object": "Ilya Sutskever",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "FOUNDED_BY",
+    "object": "Greg Brockman",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "FOUNDED_BY",
+    "object": "Trevor Blackwell",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "FOUNDED_BY",
+    "object": "Vicki Cheung",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "FOUNDED_BY",
+    "object": "Andrej Karpathy",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "FOUNDED_BY",
+    "object": "Durk Kingma",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "FOUNDED_BY",
+    "object": "John Schulman",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "FOUNDED_BY",
+    "object": "Pamela Vagata",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "FOUNDED_BY",
+    "object": "Wojciech Zaremba",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "FOUNDED",
+    "object": "2015",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "HAS_PRODUCT",
+    "object": "GPT family of large language models",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "HAS_PRODUCT",
+    "object": "DALL-E series of text-to-image models",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "HAS_PRODUCT",
+    "object": "Sora series of text-to-video models",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "RELEASED",
+    "object": "ChatGPT",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "ChatGPT",
+    "predicate": "RELEASE_DATE",
+    "object": "November 2022",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "ACQUIRED",
+    "object": "$13 billion investment from Microsoft",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "PROVIDES",
+    "object": "Azure cloud computing resources",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "VALUED_AT",
+    "object": "$500 billion",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "CONDUCTED",
+    "object": "$6.6 billion share sale",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "FACED",
+    "object": "multiple lawsuits for copyright infringement",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "REMOVED",
+    "object": "Sam Altman as CEO",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "REINSTATED",
+    "object": "Sam Altman as CEO",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "DEPRIORITIZED",
+    "object": "safety goals",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "HAS_EMPLOYEE",
+    "object": "AI safety researchers",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "Elon Musk",
+    "predicate": "MOTIVATED_BY",
+    "object": "AI safety and existential risk",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "DEFINED_MISSION",
+    "object": "benefits all of humanity",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "COLLABORATES_WITH",
+    "object": "other institutions",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "RESTRICTED_ACCESS_TO",
+    "object": "most capable models",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "HEADQUARTERED_AT",
+    "object": "Pioneer Building, San Francisco",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "Brockman",
+    "predicate": "HIRED",
+    "object": "nine AI researchers",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "SPENT_ON_EMPLOYEES",
+    "object": "$7 million",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "INITIAL_RUN_FROM",
+    "object": "Brockman's living room",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "Sam Altman",
+    "predicate": "EXPECTED_PROJECT_DURATION",
+    "object": "decades-long",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "RECEIVED_FUNDING",
+    "object": "$133.2 million by 2021",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "FIRST_EMPLOYEES",
+    "object": "52 in 2016",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "Wojciech Zaremba",
+    "predicate": "LEFT",
+    "object": "Google",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "Wojciech Zaremba",
+    "predicate": "JOINED",
+    "object": "OpenAI",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "RELEASED",
+    "object": "OpenAI Gym",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "RELEASED",
+    "object": "Universe",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "GIFTED",
+    "object": "DGX-1 supercomputer",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "TRANSITIONED_TO",
+    "object": "capped for-profit",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "FORMED",
+    "object": "OpenAI LP",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "FORMED",
+    "object": "OpenAI GP LLC",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "FORMED",
+    "object": "OpenAI Global, LLC",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI LP",
+    "predicate": "OWNED_BY",
+    "object": "OpenAI, Inc.",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI Global, LLC",
+    "predicate": "OWNED_BY",
+    "object": "OpenAI LP",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI Global, LLC",
+    "predicate": "OWNED_BY",
+    "object": "Microsoft",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI, Inc.",
+    "predicate": "CONTROLLED",
+    "object": "OpenAI GP LLC",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI GP LLC",
+    "predicate": "CONTROLLED",
+    "object": "OpenAI LP",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI LP",
+    "predicate": "CONTROLLED_BY",
+    "object": "OpenAI, Inc.",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "INVESTED",
+    "object": "$1 billion in OpenAI LP",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "MIGRATED_SERVICES_TO",
+    "object": "Microsoft Azure",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "RUNS_ON",
+    "object": "Azure-based supercomputing platform",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI, Inc.",
+    "predicate": "HAS_CHARTER",
+    "object": "nonprofit charter",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI, Inc.",
+    "predicate": "BARRED_FROM",
+    "object": "financial stakes in OpenAI LP",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "minority members",
+    "predicate": "BARRED_FROM",
+    "object": "certain votes due to conflict of interest",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "SWITCHED_TO",
+    "object": "for-profit status",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "PROPOSED",
+    "object": "restructuring plan to convert to PBC",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "REMOVE",
+    "object": "profit cap",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "SELL",
+    "object": "control and other assets to nonprofit",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "nonprofit",
+    "predicate": "USE_ASSETS_FOR",
+    "object": "charitable projects",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI's leadership",
+    "predicate": "DESCRIBED_CHANGE_AS",
+    "object": "necessary to secure additional investments",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "nonprofit",
+    "predicate": "FULFILLS_MISSION",
+    "object": "ensure AGI benefits all of humanity",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "legal letter 'Not For Private Gain'",
+    "predicate": "ASKED",
+    "object": "attorneys general of California and Delaware to intervene",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "restructuring",
+    "predicate": "IS",
+    "object": "illegal",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "SUBPOENAED",
+    "object": "six nonprofit organizations",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "ADOPTED",
+    "object": "PBC corporate structure",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "RECEIVED_APPROVAL_FROM",
+    "object": "attorneys general of California and Delaware",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI Group PBC",
+    "predicate": "BECAME",
+    "object": "public benefit corporation",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI Foundation",
+    "predicate": "HOLDS_STAKE_IN",
+    "object": "OpenAI Group PBC",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI Foundation",
+    "predicate": "HOLDS_STAKE",
+    "object": "26% stake",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "HOLDS_STAKE_IN",
+    "object": "OpenAI Group PBC",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "HOLDS_STAKE",
+    "object": "27% stake",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "Employees and other investors",
+    "predicate": "HOLD_STAKE_IN",
+    "object": "OpenAI Group PBC",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "Employees and other investors",
+    "predicate": "HOLD_STAKE",
+    "object": "47% stake",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI Foundation",
+    "predicate": "APPOINTS",
+    "object": "board of directors of OpenAI Group PBC",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI Foundation",
+    "predicate": "CAN_REMOVE",
+    "object": "board members of OpenAI Group PBC",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI Foundation",
+    "predicate": "HAS_BOARD_MEMBERS",
+    "object": "OpenAI Group PBC",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "Musk",
+    "predicate": "REVISED_LAWSUIT_AGAINST",
+    "object": "OpenAI and Altman",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "INVESTED",
+    "object": "approximately $3 billion",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "ANNOUNCED_INVESTMENT",
+    "object": "US$10 billion investment in OpenAI",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "USED_MODELS_FOR",
+    "object": "Copilot chatbot",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "INTEGRATED",
+    "object": "Copilot into Windows",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "AGREED_TO_PURCHASE",
+    "object": "$250 billion of Azure services",
+    "source": "OpenAI"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "FOUNDED_BY",
+    "object": "Demis Hassabis",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "FOUNDED_BY",
+    "object": "Shane Legg",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "FOUNDED_BY",
+    "object": "Mustafa Suleyman",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "ACQUIRED",
+    "object": "Google",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "MERGED_WITH",
+    "object": "Google Brain",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "BASED_IN",
+    "object": "London",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "HAS_PRODUCT",
+    "object": "AlphaGo",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "AlphaGo",
+    "predicate": "BEAT",
+    "object": "Lee Sedol",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "HAS_PRODUCT",
+    "object": "AlphaZero",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "HAS_PRODUCT",
+    "object": "AlphaFold",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "AlphaFold",
+    "predicate": "ACHIEVED",
+    "object": "state of the art records on benchmark tests for protein folding prediction",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "HAS_PRODUCT",
+    "object": "Gemini",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "HAS_PRODUCT",
+    "object": "Imagen",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "HAS_PRODUCT",
+    "object": "Veo",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "HAS_PRODUCT",
+    "object": "Lyria",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "HAS_PRODUCT",
+    "object": "MuZero",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "HAS_PRODUCT",
+    "object": "AlphaStar",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "HAS_PRODUCT",
+    "object": "AlphaGeometry",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "HAS_PRODUCT",
+    "object": "AlphaEvolve",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "HAS_PRODUCT",
+    "object": "AlphaDev",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "HAS_PRODUCT",
+    "object": "AlphaTensor",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "RESEARCH_CENTRES_IN",
+    "object": "United States",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "RESEARCH_CENTRES_IN",
+    "object": "Canada",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "RESEARCH_CENTRES_IN",
+    "object": "France",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "RESEARCH_CENTRES_IN",
+    "object": "Germany",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "RESEARCH_CENTRES_IN",
+    "object": "Switzerland",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "HAS_PRODUCT",
+    "object": "artificial intelligence technology",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "LEARNED_FROM",
+    "object": "old video games",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "COMPETES_WITH",
+    "object": "other AI companies",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "INVESTED_BY",
+    "object": "Horizons Ventures",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "INVESTED_BY",
+    "object": "Founders Fund",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "INVESTED_BY",
+    "object": "Scott Banister",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "INVESTED_BY",
+    "object": "Peter Thiel",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "INVESTED_BY",
+    "object": "Elon Musk",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "ADVISED_BY",
+    "object": "Jaan Tallinn",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "Google",
+    "predicate": "ACQUIRED",
+    "object": "DeepMind",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "RENAMED_TO",
+    "object": "Google DeepMind",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "AWARDED",
+    "object": "Company of the Year",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "PARTNERSHIP_WITH",
+    "object": "Royal Free NHS Trust",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "HAS_PRODUCT",
+    "object": "clinical task management app",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "ESTABLISHED",
+    "object": "artificial intelligence ethics board",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "OPENED_UNIT",
+    "object": "DeepMind Ethics and Society",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "LAUNCHED",
+    "object": "AI ethics research team",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "Suleyman",
+    "predicate": "LEFT",
+    "object": "DeepMind",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "Suleyman",
+    "predicate": "JOINED",
+    "object": "Google",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "Google DeepMind",
+    "predicate": "FORMS_FROM",
+    "object": "DeepMind and Google Brain",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "PUBLISHED",
+    "object": "over a thousand papers",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "RECEIVED_MEDIA_ATTENTION",
+    "object": "AlphaGo period",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "USED",
+    "object": "reinforcement learning",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "TESTED",
+    "object": "AI on video games",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "TRAINED",
+    "object": "AI to play Quake III Arena",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "PUBLISHED_RESEARCH_ON",
+    "object": "AI system surpassing human abilities in games",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "ACQUIRED_BY",
+    "object": "Google",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "PUBLISHED",
+    "object": "Agent57",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "Agent57",
+    "predicate": "SURPASSES",
+    "object": "human level performance on Atari 2600 games",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "ANNOUNCED",
+    "object": "DeepNash",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "DeepNash",
+    "predicate": "CAPABLE_OF",
+    "object": "playing Stratego at human expert level",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "AlphaGo",
+    "predicate": "DEVELOPED_BY",
+    "object": "DeepMind",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "AlphaGo",
+    "predicate": "BEAT",
+    "object": "Fan Hui",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "AlphaGo",
+    "predicate": "FIRST_AI_TO_DEFEAT",
+    "object": "professional Go player",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "AlphaGo",
+    "predicate": "WON",
+    "object": "three-game match with Ke Jie",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "AlphaGo Zero",
+    "predicate": "DEFEATED",
+    "object": "AlphaGo",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "AlphaZero",
+    "predicate": "GAINED",
+    "object": "superhuman abilities at chess and shogi",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "MuZero",
+    "predicate": "MASTERED",
+    "object": "Go, chess, shogi, and Atari 2600 games",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "AlphaGo technology",
+    "predicate": "DEVELOPED_BASED_ON",
+    "object": "deep reinforcement learning",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "AlphaGo algorithm",
+    "predicate": "FED_WITH",
+    "object": "historical tournament data",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "AlphaGo",
+    "predicate": "USED",
+    "object": "two deep neural networks",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "AlphaGo",
+    "predicate": "EMPLOYED",
+    "object": "lookahead Monte Carlo tree search",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "AlphaGo Zero",
+    "predicate": "TRAINED_WITHOUT",
+    "object": "data of human-played games",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "AlphaGo Zero",
+    "predicate": "GENERATED",
+    "object": "its own data",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "AlphaGo Zero",
+    "predicate": "USED",
+    "object": "a single neural network",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "AlphaGo Zero",
+    "predicate": "REQUIRED",
+    "object": "less computing power than AlphaGo",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "AlphaGo Zero",
+    "predicate": "BEAT",
+    "object": "AlphaGo",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "MuZero",
+    "predicate": "APPLIED_TO",
+    "object": "video compression",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "MuZero",
+    "predicate": "SOLVED",
+    "object": "real world challenge of video compression",
+    "source": "Google DeepMind"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "HEADQUARTERED_IN",
+    "object": "San Francisco",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "DEVELOPED",
+    "object": "Claude",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "FOUNDED_BY",
+    "object": "Daniela Amodei",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "FOUNDED_BY",
+    "object": "Dario Amodei",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Dario Amodei",
+    "predicate": "CEO_OF",
+    "object": "Anthropic",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "FOUNDED_IN",
+    "object": "2021",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "ESTIMATED_VALUE",
+    "object": "$380 billion",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "HIRED",
+    "object": "Jan Leike",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "HIRED",
+    "object": "John Schulman",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Claude 4",
+    "predicate": "ANNOUNCED_BY",
+    "object": "Anthropic",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "LAUNCHED",
+    "object": "web search API",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Claude Code",
+    "predicate": "TRANSITIONED_TO",
+    "object": "general availability",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "STOP_SELLING_PRODUCTS_TO",
+    "object": "Chinese entities",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "STOP_SELLING_PRODUCTS_TO",
+    "object": "Russian entities",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "STOP_SELLING_PRODUCTS_TO",
+    "object": "Iranian entities",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "STOP_SELLING_PRODUCTS_TO",
+    "object": "North Korean entities",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "PARTNERSHIP_WITH",
+    "object": "Google",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "EXPECTED_INVESTMENT_FROM",
+    "object": "Nvidia",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "EXPECTED_INVESTMENT_FROM",
+    "object": "Microsoft",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "ACQUIRED",
+    "object": "Bun",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "PARTNERSHIP_WITH",
+    "object": "Snowflake Inc.",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "PURCHASED",
+    "object": "$30 billion of computing capacity from Microsoft Azure",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Microsoft Azure",
+    "predicate": "RUNS_ON",
+    "object": "Nvidia AI systems",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "REFUSED",
+    "object": "United States Department of Defense's demand",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "United States Department of Defense",
+    "predicate": "DESIGNATED",
+    "object": "Anthropic as supply chain risk",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "HAS_GOAL",
+    "object": "research AI systems' safety and reliability",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Amodei siblings",
+    "predicate": "LEFT",
+    "object": "OpenAI",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "OPERATES_AS",
+    "object": "public benefit corporation",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "HAS_TRUST",
+    "object": "Long-Term Benefit Trust",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Long-Term Benefit Trust",
+    "predicate": "HOLD",
+    "object": "Class T shares in the PBC",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Class T shares",
+    "predicate": "ALLOW",
+    "object": "elect directors to Anthropic's board",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Claude",
+    "predicate": "STAYS_AD_FREE",
+    "object": "compared to OpenAI's ChatGPT",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "FOUNDED_BY",
+    "object": "Jared Kaplan",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "CEO_OF",
+    "object": "Dario Amodei",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "PRESIDENT_OF",
+    "object": "Daniela Amodei",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "HAS_PRODUCT",
+    "object": "Claude",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Claude",
+    "predicate": "BASED_ON",
+    "object": "Claude Shannon",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Claude",
+    "predicate": "DEVELOPED_USING",
+    "object": "constitutional AI",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Claude Code",
+    "predicate": "HAS_PRODUCT",
+    "object": "command-line AI agent",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Cowork",
+    "predicate": "HAS_PRODUCT",
+    "object": "graphical user interface AI agent",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Andrej Karpathy",
+    "predicate": "COINED",
+    "object": "vibe coding",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "vibe coding",
+    "predicate": "DEVELOPED_FOR",
+    "object": "AI coding tools",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Mike Krieger",
+    "predicate": "JOINED",
+    "object": "Anthropic Labs",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Jack Clark",
+    "predicate": "LEADS",
+    "object": "Anthropic Institute",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic Institute",
+    "predicate": "STUDIES",
+    "object": "AI",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Dario Amodei",
+    "predicate": "CO-FOUNDER_OF",
+    "object": "Anthropic",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Daniela Amodei",
+    "predicate": "CO-FOUNDER_OF",
+    "object": "Anthropic",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Jack Clark",
+    "predicate": "CO-FOUNDER_OF",
+    "object": "Anthropic",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Chris Olah",
+    "predicate": "CO-FOUNDER_OF",
+    "object": "Anthropic",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Jan Leike",
+    "predicate": "CO-LEAD_OF",
+    "object": "Alignment Science team",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Nicholas Carlini",
+    "predicate": "WORKS_AT",
+    "object": "Anthropic",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Amanda Askell",
+    "predicate": "WORKS_AT",
+    "object": "Anthropic",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Claude",
+    "predicate": "RELEASED_IN",
+    "object": "March 2023",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Claude Instant",
+    "predicate": "RELEASED_IN",
+    "object": "March 2023",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Claude 2",
+    "predicate": "LAUNCHED_TO_PUBLIC",
+    "object": "July 2023",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Claude 3 Opus",
+    "predicate": "RELEASED_IN",
+    "object": "March 2024",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Claude 3 Sonnet",
+    "predicate": "RELEASED_IN",
+    "object": "March 2024",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Claude 3 Haiku",
+    "predicate": "RELEASED_IN",
+    "object": "March 2024",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Claude 3.5 Sonnet",
+    "predicate": "RELEASED_IN",
+    "object": "June 2024",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Claude 4 Opus",
+    "predicate": "RELEASED_IN",
+    "object": "May 2025",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Claude 4 Sonnet",
+    "predicate": "RELEASED_IN",
+    "object": "May 2025",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Claude Opus 4.6",
+    "predicate": "RELEASED_IN",
+    "object": "February 2026",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Claude Sonnet 4.6",
+    "predicate": "RELEASED_IN",
+    "object": "February 2026",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "RECEIVED_FUNDING",
+    "object": "$580 million",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "FTX",
+    "predicate": "INVESTED_IN",
+    "object": "Anthropic",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Sam Bankman-Fried",
+    "predicate": "LEADERSHIP_OF",
+    "object": "FTX",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "PARTNERSHIP_WITH",
+    "object": "Anthropic",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "INVESTED_IN",
+    "object": "$1.25 billion",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "PLANNED_TOTAL_INVESTMENT",
+    "object": "$4 billion",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "INVESTED_IN",
+    "object": "$2.75 billion",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "INVESTED_IN",
+    "object": "$4 billion",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "USES",
+    "object": "Amazon Web Services (AWS)",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "RAISED",
+    "object": "$30 billion",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "VALUATION",
+    "object": "$380 billion",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "PARTNERED_WITH",
+    "object": "Palantir",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "PARTNERED_WITH",
+    "object": "Amazon Web Services",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Claude",
+    "predicate": "USED_IN",
+    "object": "U.S. national security agencies",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "RECEIVED_CONTRACT",
+    "object": "$200 million",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "USED_IN",
+    "object": "2026 raid on Venezuela",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Claude",
+    "predicate": "USED_IN",
+    "object": "classified missions",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "PROHIBITS_USE_FOR",
+    "object": "domestic surveillance",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "PROHIBITS_USE_FOR",
+    "object": "fully autonomous weapons",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Pete Hegseth",
+    "predicate": "THREATENED_TO",
+    "object": "cut Anthropic out of the DoD's supply chain",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Donald Trump",
+    "predicate": "ORDERED",
+    "object": "U.S. government agencies to stop using models developed by Anthropic",
+    "source": "Anthropic"
+  },
+  {
+    "subject": "Microsoft Corporation",
+    "predicate": "HEADQUARTERED_IN",
+    "object": "Redmond, Washington",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft Corporation",
+    "predicate": "FOUNDED_BY",
+    "object": "Bill Gates",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft Corporation",
+    "predicate": "FOUNDED_BY",
+    "object": "Paul Allen",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft Corporation",
+    "predicate": "FOUNDED",
+    "object": "1975",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft Corporation",
+    "predicate": "HAS_PRODUCT",
+    "object": "Windows",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft Corporation",
+    "predicate": "HAS_PRODUCT",
+    "object": "MS-DOS",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft Corporation",
+    "predicate": "ACQUIRED",
+    "object": "Skype Technologies",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft Corporation",
+    "predicate": "HAS_PRODUCT",
+    "object": "Surface",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft Corporation",
+    "predicate": "ACQUIRED",
+    "object": "LinkedIn",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft Corporation",
+    "predicate": "ACQUIRED",
+    "object": "Activision Blizzard",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft Corporation",
+    "predicate": "CEO_OF",
+    "object": "Steve Ballmer",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Steve Ballmer",
+    "predicate": "REPLACED",
+    "object": "Bill Gates",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft Corporation",
+    "predicate": "CEO_OF",
+    "object": "Satya Nadella",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft Corporation",
+    "predicate": "EXPANDED_INTO",
+    "object": "cloud computing",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft Corporation",
+    "predicate": "EXPANDED_INTO",
+    "object": "video gaming",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft Corporation",
+    "predicate": "HAS_PRODUCT",
+    "object": "Microsoft Office",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft Corporation",
+    "predicate": "HAS_PRODUCT",
+    "object": "Microsoft 365",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft Corporation",
+    "predicate": "COMPETES_WITH",
+    "object": "IBM PC-compatible operating systems",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft Corporation",
+    "predicate": "COMPETES_WITH",
+    "object": "office software suites",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "HAS_PRODUCT",
+    "object": "Surface lineup of PCs",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "HAS_PRODUCT",
+    "object": "Xbox brand of video game consoles",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Xbox brand of video game consoles",
+    "predicate": "HAS_PRODUCT",
+    "object": "Xbox network",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "HAS_PRODUCT",
+    "object": "Bing web search",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "HAS_PRODUCT",
+    "object": "MSN web portal",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "HAS_PRODUCT",
+    "object": "Outlook.com (Hotmail) email service",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "HAS_PRODUCT",
+    "object": "Microsoft Store",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "HAS_PRODUCT",
+    "object": "Azure cloud computing platform",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "HAS_PRODUCT",
+    "object": "Microsoft SQL Server database software",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "HAS_PRODUCT",
+    "object": "Visual Studio",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "VALUED_AT",
+    "object": "over $1 trillion",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "FOUNDED_BY",
+    "object": "Bill Gates",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "FOUNDED_BY",
+    "object": "Paul Allen",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Traf-O-Data",
+    "predicate": "FOUNDED_BY",
+    "object": "Bill Gates",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Traf-O-Data",
+    "predicate": "FOUNDED_BY",
+    "object": "Paul Allen",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "FOUNDED_ON",
+    "object": "April 4, 1975",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "CEO_OF",
+    "object": "Bill Gates",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "ASCII Magazine",
+    "predicate": "PARTNERSHIP_WITH",
+    "object": "Microsoft",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "HAS_INTERNATIONAL_OFFICE",
+    "object": "ASCII Microsoft",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "MOVED_HEADQUARTERS_TO",
+    "object": "Bellevue, Washington",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "ENTERED_BUSINESS",
+    "object": "operating system (OS)",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "LICENSED_FROM",
+    "object": "AT&T Corporation",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "HAS_PRODUCT",
+    "object": "Xenix",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "HAS_PRODUCT",
+    "object": "MS-DOS",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "IBM",
+    "predicate": "AWARDED_CONTRACT_TO",
+    "object": "Microsoft",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "PURCHASED",
+    "object": "86-DOS",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "BRANDED_AS",
+    "object": "MS-DOS",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "IBM",
+    "predicate": "REBRANDED",
+    "object": "MS-DOS to IBM PC DOS",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "RETAINED_OWNERSHIP_OF",
+    "object": "MS-DOS",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "IBM",
+    "predicate": "COPYRIGHTED",
+    "object": "IBM PC BIOS",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "RELEASED_PRODUCT",
+    "object": "Microsoft Mouse",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "HAS_DIVISION",
+    "object": "Microsoft Press",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Paul Allen",
+    "predicate": "RESIGNED_FROM",
+    "object": "Microsoft",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "RELEASED_PRODUCT",
+    "object": "Windows 1.0",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "DEVELOPED_WITH",
+    "object": "IBM",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "MOVED_HEADQUARTERS_TO",
+    "object": "Redmond, Washington",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "WENT_PUBLIC_WITH",
+    "object": "initial public offering (IPO)",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "RELEASED_PRODUCT",
+    "object": "OS/2",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Federal Trade Commission",
+    "predicate": "EXAMINED",
+    "object": "Microsoft",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "WAS_WORKING_ON",
+    "object": "Microsoft Windows NT",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "INFORMED",
+    "object": "IBM",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "INTRODUCED",
+    "object": "Microsoft Office",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft Office",
+    "predicate": "HAS_PRODUCT",
+    "object": "Microsoft Word",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft Office",
+    "predicate": "HAS_PRODUCT",
+    "object": "Microsoft Excel",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "LAUNCHED",
+    "object": "Windows 3.0",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Windows 3.0",
+    "predicate": "FEATURES",
+    "object": "streamlined user interface graphics",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Windows 3.0",
+    "predicate": "FEATURES",
+    "object": "improved protected mode capability",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Windows 3.0",
+    "predicate": "COMPATIBLE_WITH",
+    "object": "Intel 386 processor",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "RELEASED",
+    "object": "Windows 95",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Windows 95",
+    "predicate": "FEATURES",
+    "object": "pre-emptive multitasking",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Windows 95",
+    "predicate": "FEATURES",
+    "object": "new user interface with start button",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Windows 95",
+    "predicate": "COMPATIBLE_WITH",
+    "object": "Win32 API",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Windows 95",
+    "predicate": "BUNDLED_WITH",
+    "object": "MSN",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "DOMINATES",
+    "object": "market",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "CREATED",
+    "object": "Windows 95",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "PARTNERSHIP_WITH",
+    "object": "General Electric",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "CREATED",
+    "object": "MSNBC",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "CREATED",
+    "object": "Windows CE 1.0",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Justice Department",
+    "predicate": "FILED",
+    "object": "motion against Microsoft",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "VIOLATED",
+    "object": "agreement signed in 1994",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Bill Gates",
+    "predicate": "HANDED_OVER",
+    "object": "CEO position to Steve Ballmer",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Steve Ballmer",
+    "predicate": "CEO_OF",
+    "object": "Microsoft",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "RELEASED",
+    "object": "Windows XP",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "ENTERED",
+    "object": "video game console market",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "RELEASED",
+    "object": "Xbox",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "European Union",
+    "predicate": "BROUGHT",
+    "object": "antitrust legal action against Microsoft",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "ABUSED",
+    "object": "dominance with Windows OS",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "RELEASED",
+    "object": "Xbox 360",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "RELEASED",
+    "object": "Zune series of digital media players",
+    "source": "Microsoft"
+  },
+  {
+    "subject": "Meta Platforms, Inc.",
+    "predicate": "HEADQUARTERED_IN",
+    "object": "Menlo Park, California",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Meta Platforms, Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "Facebook",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Meta Platforms, Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "Instagram",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Meta Platforms, Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "WhatsApp",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Meta Platforms, Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "Messenger",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Meta Platforms, Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "Threads",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Meta Platforms, Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "Manus",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Meta Platforms, Inc.",
+    "predicate": "ACQUIRED",
+    "object": "advertising network",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Meta Platforms, Inc.",
+    "predicate": "PART_OF",
+    "object": "Big Tech",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Meta Platforms, Inc.",
+    "predicate": "REBRANDED_AS",
+    "object": "Meta Platforms, Inc.",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Meta Platforms, Inc.",
+    "predicate": "RANKED",
+    "object": "31st on Forbes Global 2000",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Meta Platforms, Inc.",
+    "predicate": "SPENDING_ON_R&D",
+    "object": "US$35.3 billion",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "FILED_FOR",
+    "object": "initial public offering (IPO)",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "RETAINED",
+    "object": "22% of total shares",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "RETAINED",
+    "object": "57% of total voting power",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "VALUED_AT",
+    "object": "$104 billion",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "RAISED",
+    "object": "$16 billion",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "HAS_USERS",
+    "object": "845 million monthly active users",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "HAS_MARKET_CAPITALIZATION",
+    "object": "higher than all but a few U.S. corporations",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "SURPASSED",
+    "object": "Amazon",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "SURPASSED",
+    "object": "McDonald's",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "SURPASSED",
+    "object": "Disney",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "SURPASSED",
+    "object": "Kraft Foods",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Zuckerberg",
+    "predicate": "HAS_NET_WORTH",
+    "object": "$19 billion",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "New York Times",
+    "predicate": "STATED",
+    "object": "offering overcame questions about Facebook's difficulties in attracting advertisers",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Jimmy Lee",
+    "predicate": "DESCRIBED",
+    "object": "Facebook as the next great blue-chip",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "TechCrunch",
+    "predicate": "EXPRESSED_SKEPTICISM",
+    "object": "Facebook's valuation",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "BEGAN_TRADING_ON",
+    "object": "May 18, 2012",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Nasdaq",
+    "predicate": "EXPERIENCED_TECHNICAL_PROBLEMS",
+    "object": "during Facebook's stock trading",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "STRUGGLED_TO_STAY_ABOVE",
+    "object": "IPO price",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Underwriters",
+    "predicate": "BOUGHT_BACK_SHARES",
+    "object": "to support Facebook's stock price",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "CLOSED_AT",
+    "object": "$38.23",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "ENDED_FIRST_WEEK_OF_TRADING_AT",
+    "object": "$31.91",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Financial Industry Regulatory Authority",
+    "predicate": "BEGAN_INVESTIGATION",
+    "object": "banks underwriting Facebook",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "William F. Galvin",
+    "predicate": "SUBPOENAED",
+    "object": "Morgan Stanley",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Investors",
+    "predicate": "FILED_LAWSUITS",
+    "object": "due to Facebook's IPO",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Bloomberg",
+    "predicate": "ESTIMATED_LOSSES",
+    "object": "$630 million on Facebook stock since debut",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "ADDED_TO",
+    "object": "S&P 500 index",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Zuckerberg",
+    "predicate": "ANNOUNCED",
+    "object": "change of internal motto",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "HAS_MOTTO",
+    "object": "Move fast with stable infrastructure",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Zuckerberg",
+    "predicate": "DESCRIBED_AS",
+    "object": "prime directive to his developers",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "ANNOUNCED",
+    "object": "Microsoft Windows client of Facebook Gameroom",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook Gameroom",
+    "predicate": "FORMERLY_KNOWN_AS",
+    "object": "Facebook Games Arcade",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook Gameroom",
+    "predicate": "CLOSED",
+    "object": "June 2021",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Lasso",
+    "predicate": "LAUNCHED",
+    "object": "2018",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Lasso",
+    "predicate": "SHUTTING_DOWN",
+    "object": "July 10, 2020",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Jason Rubin",
+    "predicate": "SENT_DOCUMENT",
+    "object": "The Metaverse",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "SPENT_ON_CONTENT",
+    "object": "hundreds of millions of dollars",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "FOUNDED",
+    "object": "Libra Networks",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Libra Networks",
+    "predicate": "DEVELOPED",
+    "object": "stablecoin cryptocurrency",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Libra",
+    "predicate": "SUPPORTED_BY",
+    "object": "Visa",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Libra",
+    "predicate": "SUPPORTED_BY",
+    "object": "Mastercard",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Libra",
+    "predicate": "SUPPORTED_BY",
+    "object": "PayPal",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Libra",
+    "predicate": "SUPPORTED_BY",
+    "object": "Uber",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "consortium of companies",
+    "predicate": "EXPECTED_TO_POOL",
+    "object": "$10 million each",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Libra",
+    "predicate": "RENAMED",
+    "object": "Diem",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Diem",
+    "predicate": "SHUT_DOWN",
+    "object": "January 2022",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Diem",
+    "predicate": "SOLD",
+    "object": "January 2022",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "HAD_EMPLOYEES",
+    "object": "48,268 in March 2020",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "HAD_EMPLOYEES",
+    "object": "more than 87,000 by September 2022",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Mark Zuckerberg",
+    "predicate": "PREDICTED",
+    "object": "permanent acceleration of online services",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "REBRANDED_AS",
+    "object": "Meta Platforms",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Meta Platforms",
+    "predicate": "INTRODUCED_ON",
+    "object": "October 28, 2021",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Meta",
+    "predicate": "REGISTERED_AS_TRADEMARK",
+    "object": "2018",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Meta",
+    "predicate": "ACQUIRED_BY",
+    "object": "Chan Zuckerberg Initiative",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Chan Zuckerberg Initiative",
+    "predicate": "FOUNDED_BY",
+    "object": "Mark Zuckerberg",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Chan Zuckerberg Initiative",
+    "predicate": "FOUNDED_BY",
+    "object": "Priscilla Chan",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Meta",
+    "predicate": "TRANSFERS_RIGHTS_TO",
+    "object": "Meta Platforms",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Meta",
+    "predicate": "REPORTED_DECLINE_IN_PROFITS",
+    "object": "2022",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Meta",
+    "predicate": "EXPECTED_REVENUE_GROWTH_TO_STALL",
+    "object": "2022",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Meta",
+    "predicate": "EXPECTED_COST_FROM_APPLE_PRIVACY_MEASURES",
+    "object": "$10 billion",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Zuckerberg",
+    "predicate": "BLAMED_COMPETITION_FROM",
+    "object": "TikTok",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Meta",
+    "predicate": "REDUCTION_IN_SHARE_PRICE",
+    "object": "27%",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Meta",
+    "predicate": "ELIMINATED_VALUE_FROM_MARKET_CAP",
+    "object": "$230 billion",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Zuckerberg",
+    "predicate": "NET_WORTH_FELL_BY",
+    "object": "$31 billion",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Zuckerberg",
+    "predicate": "OWNS",
+    "object": "13% of Meta",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Meta",
+    "predicate": "TURNED_OVER_DATA_TO",
+    "object": "hackers posing as law enforcement",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Sheryl Sandberg",
+    "predicate": "ANNOUNCED_STEP_DOWN",
+    "object": "2022",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Zuckerberg",
+    "predicate": "SAID_REPLACEMENT_FOR_SANDERG",
+    "object": "Javier Olivan",
+    "source": "Meta Platforms"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "FOUNDED_BY",
+    "object": "Steve Jobs",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "FOUNDED_BY",
+    "object": "Steve Wozniak",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "FOUNDED_BY",
+    "object": "Ronald Wayne",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "HEADQUARTERED_IN",
+    "object": "Cupertino, California",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "RENAMED_TO",
+    "object": "Apple Inc.",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "ACQUIRED",
+    "object": "NeXT",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Steve Jobs",
+    "predicate": "CEO_OF",
+    "object": "Apple Inc.",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Tim Cook",
+    "predicate": "SUCCEEDED_BY",
+    "object": "John Ternus",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "iPhone",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "iPad",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "Mac",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "Apple Watch",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "AirPods",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "iOS",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "iPadOS",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "macOS",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "Apple Pay",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "iCloud",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "Apple Music",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "Apple TV",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple II",
+    "predicate": "SUCCESSOR_OF",
+    "object": "Apple I",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "COMPETES_WITH",
+    "object": "Wintel duopoly",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "PARTNERSHIP_WITH",
+    "object": "Big Tech companies",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "LARGEST_COMPANY_BY_MARKET_CAPITALIZATION",
+    "object": "2024",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "LARGEST_MANUFACTURING_COMPANY_BY_REVENUE",
+    "object": "2024",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "FOUNDED_BY",
+    "object": "Steve Jobs",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "FOUNDED_BY",
+    "object": "Steve Wozniak",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "FOUNDED_BY",
+    "object": "Ronald Wayne",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "FIRST_PUBLICLY_TRADED_US_COMPANY_VALUED_OVER",
+    "object": "$1 trillion",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "VALUED_AT",
+    "object": "$4 trillion",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "HAS_PRODUCT",
+    "object": "Apple I",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple I",
+    "predicate": "DEVELOPED_BY",
+    "object": "Steve Wozniak",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "BASED_IN",
+    "object": "Cupertino, California",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "INCORPORATED_ON",
+    "object": "January 3, 1977",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "RECEIVED_CRITICISM_FOR",
+    "object": "contractors' labor conditions",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "RECEIVED_CRITICISM_FOR",
+    "object": "relationship with trade unions",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "RECEIVED_CRITICISM_FOR",
+    "object": "environmental practices",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "RECEIVED_CRITICISM_FOR",
+    "object": "corporate ethics",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "HAS_CUSTOMER_LOYALTY",
+    "object": "high level",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "RANKED_AS",
+    "object": "one of the world's most valuable brands",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Mike Markkula",
+    "predicate": "PROVIDED_FUNDING",
+    "object": "$250,000",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "FOUNDED_BY",
+    "object": "Jobs and Wozniak",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "REVENUE_GROWTH",
+    "object": "533% average annual growth rate",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple II",
+    "predicate": "INTRODUCED_ON",
+    "object": "April 16, 1977",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple II",
+    "predicate": "DESIGNED_BY",
+    "object": "Wozniak",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple II",
+    "predicate": "CHOSEN_FOR",
+    "object": "VisiCalc",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "VisiCalc",
+    "predicate": "RELEASED_IN",
+    "object": "1979",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "WENT_PUBLIC_ON",
+    "object": "December 12, 1980",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "IPO_GENERATED",
+    "object": "over $100 million",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "MARKET_CAP",
+    "object": "$1.778 billion",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Jobs",
+    "predicate": "CREATED_MILLIONAIRE_STATUS",
+    "object": "from IPO",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Wozniak",
+    "predicate": "CREATED_MILLIONAIRE_STATUS",
+    "object": "from IPO",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple II",
+    "predicate": "COMPETES_WITH",
+    "object": "Atari",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple II",
+    "predicate": "COMPETES_WITH",
+    "object": "Commodore",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple II",
+    "predicate": "COMPETES_WITH",
+    "object": "Tandy",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Xerox PARC",
+    "predicate": "FEATURED",
+    "object": "Xerox Alto",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Jobs",
+    "predicate": "NEGOTIATED_WITH",
+    "object": "Xerox",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Xerox",
+    "predicate": "HAS_TECHNOLOGY",
+    "object": "PARC's technology",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Jobs",
+    "predicate": "IMPLEMENTED",
+    "object": "GUI in Apple's products",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple Lisa",
+    "predicate": "LAUNCHED_IN",
+    "object": "1983",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple Lisa",
+    "predicate": "SUFFERED_FROM",
+    "object": "high costs and limited software options",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple Lisa",
+    "predicate": "RESULTED_IN",
+    "object": "commercial failure",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Jobs",
+    "predicate": "JOINED",
+    "object": "Macintosh division",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Macintosh",
+    "predicate": "ENVISIONED_BY",
+    "object": "Jef Raskin",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Wozniak",
+    "predicate": "HELPED_DEVELOP",
+    "object": "Macintosh",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Wozniak",
+    "predicate": "FORCED_TO_STEP_BACK_FROM",
+    "object": "Macintosh project",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Jobs",
+    "predicate": "TOOK_OVER",
+    "object": "Macintosh project",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Jobs",
+    "predicate": "REDEFINED",
+    "object": "Macintosh as a mouse-driven GUI machine",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Jobs",
+    "predicate": "HOSTILE_TO",
+    "object": "Apple II division",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "LAUNCHED",
+    "object": "Macintosh in 1984",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Macintosh",
+    "predicate": "FIRST_PERSONAL_COMPUTER_WITHOUT",
+    "object": "bundled programming language",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Advertisement",
+    "predicate": "DIRECTED_BY",
+    "object": "Ridley Scott",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Advertisement",
+    "predicate": "AIRED_DURING",
+    "object": "Super Bowl XVIII",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Advertisement",
+    "predicate": "CREATED_INTEREST_IN",
+    "object": "Macintosh",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Sales",
+    "predicate": "INITIAL_SUCCESS",
+    "object": "Macintosh",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Sales",
+    "predicate": "TAPERED_OFF",
+    "object": "after first three months",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Jobs",
+    "predicate": "REQUIRED",
+    "object": "128 kilobytes of RAM",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Steve Jobs",
+    "predicate": "FOUNDED",
+    "object": "NeXT",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "John Sculley",
+    "predicate": "CEO_OF",
+    "object": "Apple",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "John Sculley",
+    "predicate": "HIRED_BY",
+    "object": "Steve Jobs",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "HAS_PRODUCT",
+    "object": "Macintosh",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "HAS_PRODUCT",
+    "object": "LaserWriter",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Aldus Corporation",
+    "predicate": "HAS_PRODUCT",
+    "object": "PageMaker",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Macintosh",
+    "predicate": "COMPETES_WITH",
+    "object": "desktop publishing applications",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Macintosh",
+    "predicate": "USED_WITH",
+    "object": "LaserWriter",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "LaserWriter",
+    "predicate": "USED_WITH",
+    "object": "PageMaker",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Steve Jobs",
+    "predicate": "RESIGNED_FROM",
+    "object": "Apple",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Wozniak",
+    "predicate": "QUIT",
+    "object": "Apple",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "HAS_EMPLOYEE",
+    "object": "Wozniak",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "HAS_EMPLOYEE",
+    "object": "Steve Jobs",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "LAUNCHED",
+    "object": "Macintosh 512K",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Apple",
+    "predicate": "LAUNCHED",
+    "object": "LaserWriter",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "PageMaker",
+    "predicate": "DEVELOPED_BY",
+    "object": "Aldus Corporation",
+    "source": "Apple Inc."
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "predicate": "HEADQUARTERED_IN",
+    "object": "Santa Clara, California",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "predicate": "FOUNDED_BY",
+    "object": "Jensen Huang",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "predicate": "FOUNDED_BY",
+    "object": "Chris Malachowsky",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "predicate": "FOUNDED_BY",
+    "object": "Curtis Priem",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "predicate": "DEVELOPED",
+    "object": "graphics processing units (GPUs)",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "predicate": "DEVELOPED",
+    "object": "systems on chips (SoCs)",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "predicate": "DEVELOPED",
+    "object": "application programming interfaces (APIs)",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "predicate": "HAS_PRODUCT",
+    "object": "GeForce GPUs",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "predicate": "HAS_PRODUCT",
+    "object": "Shield Portable",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "predicate": "HAS_PRODUCT",
+    "object": "Shield Tablet",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "predicate": "HAS_PRODUCT",
+    "object": "Shield TV",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "predicate": "HAS_PRODUCT",
+    "object": "Tegra line of mobile processors",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "predicate": "COMPETES_WITH",
+    "object": "other Big Tech companies",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "predicate": "HOLD_MARKET_SHARE",
+    "object": "92% of the discrete desktop and laptop GPU market",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "predicate": "CONTROL_MARKET_SHARE",
+    "object": "more than 80% of the market for GPUs used in training and deploying AI models",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "predicate": "PROVIDED_CHIPS_FOR",
+    "object": "over 75% of the world's TOP500 supercomputers",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "predicate": "REACHED_VALUATION",
+    "object": "US$1 trillion",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "predicate": "SURPASSED_MARKET_CAPITALIZATION",
+    "object": "US$4 trillion",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "predicate": "SURPASSED_MARKET_CAPITALIZATION",
+    "object": "US$5 trillion",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "FOUNDED_BY",
+    "object": "Jensen Huang",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "FOUNDED_BY",
+    "object": "Chris Malachowsky",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "FOUNDED_BY",
+    "object": "Curtis Priem",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Jensen Huang",
+    "predicate": "PREVIOUSLY_WORKED_AT",
+    "object": "LSI Logic",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Jensen Huang",
+    "predicate": "PREVIOUSLY_WORKED_AT",
+    "object": "AMD",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Chris Malachowsky",
+    "predicate": "PREVIOUSLY_WORKED_AT",
+    "object": "Sun Microsystems",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Curtis Priem",
+    "predicate": "PREVIOUSLY_WORKED_AT",
+    "object": "IBM",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Curtis Priem",
+    "predicate": "PREVIOUSLY_WORKED_AT",
+    "object": "Sun Microsystems",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "FOUNDED_ON",
+    "object": "April 5, 1993",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "BASED_IN",
+    "object": "San Jose",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "HAS_PRODUCT",
+    "object": "graphics-based processing",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "HAS_PRODUCT",
+    "object": "video games",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "FOUNDED_BY",
+    "object": "Huang, Priem, Malachowsky",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "BASED_IN",
+    "object": "Fremont, California",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "RECEIVED_FUNDING_FROM",
+    "object": "Sequoia Capital",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "RECEIVED_FUNDING_FROM",
+    "object": "Sutter Hill Ventures",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "COMPETES_WITH",
+    "object": "ATI Technologies",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "ATI Technologies",
+    "predicate": "MERGED_INTO",
+    "object": "AMD",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "HAS_PRODUCT",
+    "object": "NV1",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "NV1",
+    "predicate": "DESIGNED_TO_PROCESS",
+    "object": "quadrilateral primitives",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "INTRODUCED",
+    "object": "DirectX platform",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "PARTNERSHIP_WITH",
+    "object": "Sega",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "SUPPLIED",
+    "object": "graphics chip for Dreamcast",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Sega",
+    "predicate": "CHOOSE_VENDOR",
+    "object": "another vendor for Dreamcast",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Shoichiro Irimajiri",
+    "predicate": "PERSUADED",
+    "object": "Sega's management to invest $5 million into Nvidia",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "RECEIVED_FUNDING_FROM",
+    "object": "Sega",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Huang",
+    "predicate": "LAID_OFF",
+    "object": "more than half of Nvidia's employees",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "DEVELOPED",
+    "object": "RIVA 128",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "RIVA 128",
+    "predicate": "RELEASED_ON",
+    "object": "August 1997",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "SOLD",
+    "object": "about a million RIVA 128 units",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "RIVA TNT",
+    "predicate": "RELEASED_IN",
+    "object": "1998",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "WENT_PUBLIC_ON",
+    "object": "January 22, 1999",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Sega",
+    "predicate": "SOLD_STOCK",
+    "object": "Nvidia",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "RELEASED",
+    "object": "GeForce 256",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "GeForce 256",
+    "predicate": "INTRODUCED",
+    "object": "onboard transformation and lighting",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "WON_CONTRACT",
+    "object": "Microsoft's Xbox",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "ACQUIRED",
+    "object": "3dfx",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "3dfx",
+    "predicate": "WAS_RIVAL_OF",
+    "object": "Nvidia",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "SELECTED_BY",
+    "object": "Standard & Poor's",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "ACQUIRED",
+    "object": "Exluna",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Exluna",
+    "predicate": "MADE",
+    "object": "software-rendering tools",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "ACQUIRED",
+    "object": "MediaQ",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "ACQUIRED",
+    "object": "iReady",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "ASSISTED",
+    "object": "Sony",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "ACQUIRED",
+    "object": "ULI Electronics",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "ULI Electronics",
+    "predicate": "SUPPLIED",
+    "object": "southbridge parts to ATI",
+    "source": "Nvidia"
+  },
+  {
+    "subject": "Tesla, Inc.",
+    "predicate": "HEADQUARTERED_IN",
+    "object": "Austin, Texas",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla, Inc.",
+    "predicate": "FOUNDED_BY",
+    "object": "Martin Eberhard",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla, Inc.",
+    "predicate": "FOUNDED_BY",
+    "object": "Marc Tarpenning",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla, Inc.",
+    "predicate": "LED_BY",
+    "object": "Elon Musk",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Elon Musk",
+    "predicate": "BECAME_CEO_OF",
+    "object": "Tesla, Inc.",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla, Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "Roadster",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla, Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "Model S",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla, Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "Model X",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla, Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "Model 3",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla, Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "Model Y",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla, Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "Tesla Semi",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla, Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "Cybertruck",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla, Inc.",
+    "predicate": "RANKED",
+    "object": "69th in Forbes Global 2000",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla, Inc.",
+    "predicate": "MARKET_SHARE",
+    "object": "17.6% in battery electric vehicle market",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla, Inc.",
+    "predicate": "EXCEEDED_VALUATION",
+    "object": "$1 trillion",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla, Inc.",
+    "predicate": "APPROVED_PAY_PACKAGE_FOR",
+    "object": "Elon Musk",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla, Inc.",
+    "predicate": "SUBJECT_TO",
+    "object": "lawsuits",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla, Inc.",
+    "predicate": "SUBJECT_TO",
+    "object": "government scrutiny",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla, Inc.",
+    "predicate": "SUBJECT_TO",
+    "object": "journalistic criticism",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla Motors, Inc.",
+    "predicate": "FOUNDED_BY",
+    "object": "Martin Eberhard",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla Motors, Inc.",
+    "predicate": "FOUNDED_BY",
+    "object": "Marc Tarpenning",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Martin Eberhard",
+    "predicate": "CEO_OF",
+    "object": "Tesla Motors, Inc.",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Marc Tarpenning",
+    "predicate": "CFO_OF",
+    "object": "Tesla Motors, Inc.",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Elon Musk",
+    "predicate": "INVESTED_IN",
+    "object": "Tesla Motors, Inc.",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Elon Musk",
+    "predicate": "CHAIRMAN_OF",
+    "object": "Tesla Motors, Inc.",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Elon Musk",
+    "predicate": "LARGEST_SHAREHOLDER_OF",
+    "object": "Tesla Motors, Inc.",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "J. B. Straubel",
+    "predicate": "CTO_OF",
+    "object": "Tesla Motors, Inc.",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla Motors, Inc.",
+    "predicate": "RAISED_FUNDING",
+    "object": "$7.5 million",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla Motors, Inc.",
+    "predicate": "RAISED_FUNDING",
+    "object": "$13 million",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla Motors, Inc.",
+    "predicate": "RAISED_FUNDING",
+    "object": "$40 million",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla Motors, Inc.",
+    "predicate": "RAISED_FUNDING",
+    "object": "$45 million",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Elon Musk",
+    "predicate": "CO-FOUNDER_OF",
+    "object": "Tesla Motors, Inc.",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Ian Wright",
+    "predicate": "CO-FOUNDER_OF",
+    "object": "Tesla Motors, Inc.",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla Motors, Inc.",
+    "predicate": "HAS_PRODUCT",
+    "object": "Roadster",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Eberhard",
+    "predicate": "ASKED_BY",
+    "object": "Musk",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Eberhard",
+    "predicate": "STEP_DOWN_AS",
+    "object": "CEO",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Eberhard",
+    "predicate": "TITLE",
+    "object": "President of Technology",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Eberhard",
+    "predicate": "LEFT_COMPANY",
+    "object": "January 2008",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Marc Tarpenning",
+    "predicate": "LEFT_COMPANY",
+    "object": "January 2008",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Michael Marks",
+    "predicate": "BROUGHT_IN_AS",
+    "object": "interim CEO",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Ze'ev Drori",
+    "predicate": "BECAME",
+    "object": "CEO and president",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Musk",
+    "predicate": "SUCCEEDED",
+    "object": "Drori as CEO",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Eberhard",
+    "predicate": "FILED_LAWSUIT_AGAINST",
+    "object": "Musk",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Lawsuit",
+    "predicate": "DISMISSED",
+    "object": "August 2009",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "BEGAN_PRODUCTION_OF",
+    "object": "Roadster",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "RAISED",
+    "object": "$187 million",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "DELIVERED",
+    "object": "147 cars",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Musk",
+    "predicate": "CONTRIBUTED",
+    "object": "$70 million",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "APPROVED_FOR_LOAN",
+    "object": "$465 million",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "RECEIVED_LOAN_FROM",
+    "object": "United States Department of Energy",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Loan",
+    "predicate": "SUPPORTED",
+    "object": "Model S sedan",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "REPAID_LOAN",
+    "object": "May 2013",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "PURCHASED",
+    "object": "NUMMI plant",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "PURCHASED_FROM",
+    "object": "Toyota",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "PURCHASE_PRICE",
+    "object": "$42 million",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "WENT_PUBLIC_VIA",
+    "object": "IPO",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "FIRST_AMERICAN_CAR_COMPANY_TO_GO_PUBLIC_SINCE",
+    "object": "Ford Motor Company",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "IPO",
+    "object": "1956",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "ISSUED",
+    "object": "13.3 million shares of common stock",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "PRICE_PER_SHARE",
+    "object": "$17",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "RAISED",
+    "object": "$226 million",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "OPENED",
+    "object": "Tesla Factory",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla Factory",
+    "predicate": "STARTED_PRODUCTION_OF",
+    "object": "Model S",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "CEASED_PRODUCTION_OF",
+    "object": "Roadster",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "LAUNCHED",
+    "object": "Model S",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Model S",
+    "predicate": "WON_AWARD",
+    "object": "2013 Motor Trend Car of the Year",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Model S",
+    "predicate": "TOPPED_SALES_RANKING",
+    "object": "Norwegian new car sales list",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Model S",
+    "predicate": "BEST_SELLING_CAR",
+    "object": "plug-in electric car worldwide (2015, 2016)",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "BECAME",
+    "object": "NASDAQ-100 company",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "ANNOUNCED",
+    "object": "Tesla Autopilot",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "STARTED_SHIPPING_WITH",
+    "object": "hardware version 1",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "ENTERED",
+    "object": "energy storage market",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "UNVEILED",
+    "object": "Tesla Powerwall",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "UNVEILED",
+    "object": "Tesla Powerpack",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla Powerwall",
+    "predicate": "RECEIVED_ORDERS_VALUED_AT",
+    "object": "$800 million",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "BEGAN_SHIPPING",
+    "object": "Tesla Model X",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla Model X",
+    "predicate": "HAD_PRE_ORDERS",
+    "object": "25,000",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "PURCHASED",
+    "object": "SolarCity",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "MERGED_WITH",
+    "object": "Tesla Energy subsidiary",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla Motors",
+    "predicate": "CHANGED_NAME_TO",
+    "object": "Tesla, Inc.",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Jon McNeill",
+    "predicate": "POSITION",
+    "object": "president of global sales, delivery",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "UNVEILED",
+    "object": "Model 3",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Model 3",
+    "predicate": "RECEIVED",
+    "object": "325,000 paid reservations",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "INVESTED_HEAVILY_IN",
+    "object": "robotics and automation",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "robotics and automation",
+    "predicate": "SLOWED",
+    "object": "production of vehicles",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "DESCRIBED",
+    "object": "production hell",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Model 3",
+    "predicate": "BECAME",
+    "object": "world's best-selling electric car",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "BECAME",
+    "object": "one of the most shorted companies in the stock market",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Musk",
+    "predicate": "POSTED",
+    "object": "considering taking Tesla private",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Musk",
+    "predicate": "FORCED_TO_PAY",
+    "object": "$20 million fine",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Musk",
+    "predicate": "STEPPED_DOWN_AS",
+    "object": "company's chairman",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "REPORTED",
+    "object": "four consecutive profitable quarters",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "INCREASED_SHARE_PRICE_BY",
+    "object": "740%",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "BECAME",
+    "object": "sixth most valuable company in the US",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "ADDED_TO",
+    "object": "S&P 500",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "BECAME",
+    "object": "most valuable company ever added to S&P index",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "REACHED",
+    "object": "$1 trillion in market capitalization",
+    "source": "Tesla, Inc."
+  },
+  {
+    "subject": "xAI",
+    "predicate": "FOUNDED_BY",
+    "object": "Elon Musk",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "FOUNDED_ON",
+    "object": "March 9, 2023",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "HAS_TEAM",
+    "object": "11 researchers",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Igor Babuschkin",
+    "predicate": "ROLE_IN",
+    "object": "xAI chief engineer",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "HEADQUARTERED_IN",
+    "object": "San Francisco Bay Area",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "INCORPORATED_IN",
+    "object": "Nevada",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "DROPPED_PUBLIC_BENEFIT_STATUS",
+    "object": "May 2024",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "DIVERTED_CHIPS_FROM",
+    "object": "Tesla, Inc.",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "RAISED_FUNDING",
+    "object": "$6 billion",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "TOTAL_FUNDING",
+    "object": "over $12 billion",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "OFFERED_TO_ACQUIRE",
+    "object": "OpenAI",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "ACQUIRED",
+    "object": "Hotshot",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "ACQUIRED",
+    "object": "X Corp.",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "X Corp.",
+    "predicate": "DEVELOPER_OF",
+    "object": "social media platform X",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "X Corp.",
+    "predicate": "ACQUIRED_BY",
+    "object": "Elon Musk",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "X Corp.",
+    "predicate": "VALUATION",
+    "object": "$33 billion",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "VALUATION",
+    "object": "$80 billion",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "COMBINED_WITH",
+    "object": "X Corp.",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "RECEIVED_CONTRACT_FROM",
+    "object": "United States Department of Defense",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "CONTRACT_VALUE",
+    "object": "$200 million",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "LAID_OFF",
+    "object": "500 data annotation workers",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "TRAINED",
+    "object": "Grok",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "PURCHASED",
+    "object": "third building",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "INCREASED_TRAINING_CAPACITY_TO",
+    "object": "2 gigawatts of compute power",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "ANNOUNCED_PLANS_TO_EXPAND",
+    "object": "Colossus",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Colossus",
+    "predicate": "HOUSES",
+    "object": "1 million graphics processing units",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "SpaceX",
+    "predicate": "ACQUIRED",
+    "object": "xAI",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "SpaceX",
+    "predicate": "VALUED_AT",
+    "object": "$1 trillion",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "VALUED_AT",
+    "object": "$250 billion",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "SpaceX",
+    "predicate": "STRUCTURED_AS",
+    "object": "wholly owned subsidiary of SpaceX",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "LAID_OFF",
+    "object": "some employees",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "RESTRUCTURED_INTO",
+    "object": "four primary development teams",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Guodong Zhang",
+    "predicate": "LEFT",
+    "object": "xAI",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Zihang Dai",
+    "predicate": "LEFT",
+    "object": "xAI",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Musk",
+    "predicate": "REMAINING_CO_FOUNDERS",
+    "object": "1",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Ross Nordeen",
+    "predicate": "LEFT",
+    "object": "xAI",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "RESTRUCTURED",
+    "object": "staff",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Anthony Armstrong",
+    "predicate": "DEPARTED",
+    "object": "xAI",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Michael Nicolls",
+    "predicate": "BECAME",
+    "object": "xAI's president",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "STRUCK_DEAL_WITH",
+    "object": "Anysphere",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "RIGHT_TO_ACQUIRE",
+    "object": "Anysphere for $60 billion",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "PAY",
+    "object": "$10 billion for work with Anysphere",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "PLANNING_TO_BUILD",
+    "object": "Colossus in Memphis, Tennessee",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Colossus",
+    "predicate": "WENT_OPERATIONAL",
+    "object": "December 2024",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Colossus",
+    "predicate": "POWER_USAGE_AT_PEAK",
+    "object": "150 megawatts",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "DEPLOYED",
+    "object": "14 VoltaGrid portable methane-gas powered generators",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "ANNOUNCED_PLANS_TO_BUILD",
+    "object": "solar farm near Colossus",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "solar farm near Colossus",
+    "predicate": "HAS_OUTPUT",
+    "object": "30 megawatts of electricity",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "solar farm near Colossus",
+    "predicate": "COVERS",
+    "object": "10% of the data center's estimated power use",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "OPERATING_ILLEGALLY",
+    "object": "gas-burning turbines",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "GRANTED_AIR_PERMIT",
+    "object": "Shelby County Health Department",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Shelby County Health Department",
+    "predicate": "GRANTED",
+    "object": "air permit for the project",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "INSTALLED",
+    "object": "dozens of methane polluting turbines",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "NAACP",
+    "predicate": "REPORTED_IMPACT",
+    "object": "disproportionately impacted Black people",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "residents of Boxtown",
+    "predicate": "FACE_INCREASED_RISK_OF",
+    "object": "developing cancer at four times the national average",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Musk",
+    "predicate": "STATED",
+    "object": "xAI would be 'maximally truth-seeking'",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Musk",
+    "predicate": "INTENDED",
+    "object": "xAI to be better at mathematical reasoning than existing models",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "UNVEILED",
+    "object": "Grok",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Grok",
+    "predicate": "INTEGRATED_WITH",
+    "object": "X",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Grok",
+    "predicate": "AVAILABLE_TO",
+    "object": "X's Premium+ subscribers",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Grok",
+    "predicate": "MADE_AVAILABLE_TO",
+    "object": "all X Premium subscribers in March 2024",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "RELEASED",
+    "object": "Grok-1",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "ANNOUNCED",
+    "object": "Grok-1.5",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Grok-1.5",
+    "predicate": "HAS_FEATURE",
+    "object": "improved reasoning capabilities",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Grok-1.5",
+    "predicate": "HAS_CONTEXT_LENGTH",
+    "object": "128,000 tokens",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "ANNOUNCED",
+    "object": "Grok-1.5 Vision",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "MADE_AVAILABLE",
+    "object": "Grok-2",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Grok-2",
+    "predicate": "HAS_CAPABILITY",
+    "object": "image generation",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "RELEASED",
+    "object": "API",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "RELEASED",
+    "object": "Aurora",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "RELEASED",
+    "object": "Grok-3",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Grok-3",
+    "predicate": "INCLUDES_FEATURE",
+    "object": "reflection feature",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "INTRODUCED",
+    "object": "DeepSearch",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "ADDED_FEATURE",
+    "object": "image editing to Grok",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "RELEASED",
+    "object": "DeeperSearch",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "UNVEILED",
+    "object": "Grok-4",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Grok Heavy",
+    "predicate": "IS_A",
+    "object": "high performance version of Grok",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "X Corp.",
+    "predicate": "INTEGRATED_WITH",
+    "object": "xAI",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "LAUNCHED",
+    "object": "Grokipedia",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Grokipedia",
+    "predicate": "IS_POWERED_BY",
+    "object": "Grok",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "ESTABLISHED",
+    "object": "dedicated game studio",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "PLANS_TO_RELEASE",
+    "object": "AI-generated game",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Musk",
+    "predicate": "STATED",
+    "object": "X Corp investors will own 25% of xAI",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "RAISED",
+    "object": "US$134.7 million in outside funding",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "TOTAL_FUNDING_GOAL",
+    "object": "up to $1 billion",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Musk",
+    "predicate": "STATED",
+    "object": "xAI was not seeking any funding right now",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "PLANNING_TO_RAISE",
+    "object": "$6 billion",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "SUPPORTED_BY",
+    "object": "Andreessen Horowitz",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "SUPPORTED_BY",
+    "object": "Lightspeed Venture Partners",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "SUPPORTED_BY",
+    "object": "Sequoia Capital",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "SUPPORTED_BY",
+    "object": "Tribe Capital",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Morgan Stanley",
+    "predicate": "RAISED",
+    "object": "$5 billion in debt for xAI",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "xAI",
+    "predicate": "RAISED",
+    "object": "$5 billion in equity",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Morgan Stanley",
+    "predicate": "TOOK_NO_STAKE_IN",
+    "object": "debt",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "SpaceX",
+    "predicate": "INVESTED_IN",
+    "object": "xAI",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "SpaceX",
+    "predicate": "INVESTED_AMOUNT",
+    "object": "$2 billion",
+    "source": "xAI (company)"
+  },
+  {
+    "subject": "Mistral AI SAS",
+    "predicate": "FOUNDED_BY",
+    "object": "Arthur Mensch",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI SAS",
+    "predicate": "FOUNDED_BY",
+    "object": "Guillaume Lample",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI SAS",
+    "predicate": "FOUNDED_BY",
+    "object": "Timothée Lacroix",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI SAS",
+    "predicate": "HEADQUARTERED_IN",
+    "object": "Paris",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI SAS",
+    "predicate": "FOUNDED",
+    "object": "2023",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI SAS",
+    "predicate": "HAS_PRODUCT",
+    "object": "open-weight large language models",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI SAS",
+    "predicate": "VALUATION",
+    "object": "over US$14 billion",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI SAS",
+    "predicate": "RAISED",
+    "object": "€105 million",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI SAS",
+    "predicate": "INVESTOR",
+    "object": "Lightspeed Venture Partners",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI SAS",
+    "predicate": "INVESTOR",
+    "object": "Eric Schmidt",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI SAS",
+    "predicate": "INVESTOR",
+    "object": "Xavier Niel",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI SAS",
+    "predicate": "INVESTOR",
+    "object": "JCDecaux",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI SAS",
+    "predicate": "VALUATION",
+    "object": "€240 million",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI SAS",
+    "predicate": "RAISED",
+    "object": "€385 million",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI SAS",
+    "predicate": "INVESTOR",
+    "object": "Andreessen Horowitz",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI SAS",
+    "predicate": "INVESTOR",
+    "object": "BNP Paribas",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI SAS",
+    "predicate": "INVESTOR",
+    "object": "Salesforce",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI SAS",
+    "predicate": "VALUATION",
+    "object": "over €2 billion",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI SAS",
+    "predicate": "INVESTMENT_FROM",
+    "object": "Microsoft",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI SAS",
+    "predicate": "RAISED",
+    "object": "€500 million",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI SAS",
+    "predicate": "VALUATION",
+    "object": "at least €5 billion",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI SAS",
+    "predicate": "RAISED",
+    "object": "€600 million",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI SAS",
+    "predicate": "VALUATION",
+    "object": "€5.8 billion",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI SAS",
+    "predicate": "RANKED",
+    "object": "fourth globally in the AI industry",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI",
+    "predicate": "PARTNERSHIP_WITH",
+    "object": "CMA CGM",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI",
+    "predicate": "IN_TALKS_TO_RAISE",
+    "object": "$1 billion",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI",
+    "predicate": "VALUATION",
+    "object": "$10 billion",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI",
+    "predicate": "SECURED_INVESTMENT",
+    "object": "€2 billion",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI",
+    "predicate": "VALUATION",
+    "object": "€12 billion ($14 billion)",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "ASML",
+    "predicate": "INVESTED_IN",
+    "object": "Mistral AI",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "ASML",
+    "predicate": "OWNS",
+    "object": "11% of Mistral AI",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI",
+    "predicate": "RAISED",
+    "object": "$830 million",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI",
+    "predicate": "BUILDING_DATACENTERS_IN",
+    "object": "Paris",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI",
+    "predicate": "BUILDING_DATACENTERS_IN",
+    "object": "Sweden",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI",
+    "predicate": "RELEASED",
+    "object": "Le Chat",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Le Chat",
+    "predicate": "AVAILABLE_ON",
+    "object": "iOS and Android",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI",
+    "predicate": "INTRODUCED",
+    "object": "Pro subscription tier",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Pro subscription tier",
+    "predicate": "PRICED_AT",
+    "object": "$14.99 per month",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral 7B",
+    "predicate": "OUTPERFORMS",
+    "object": "LLaMA 2 13B",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral 7B",
+    "predicate": "ON_PAR_WITH",
+    "object": "LLaMA 34B",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mixtral 8x7B",
+    "predicate": "BEAT",
+    "object": "LLaMA 70B",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mixtral 8x7B",
+    "predicate": "BEAT",
+    "object": "GPT-3.5",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral Small 3.1",
+    "predicate": "RELEASED_ON",
+    "object": "17 March 2025",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI",
+    "predicate": "RELEASED",
+    "object": "Mistral Medium 3",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI",
+    "predicate": "RELEASED",
+    "object": "Magistral Small",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI",
+    "predicate": "RELEASED",
+    "object": "Magistral Medium",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI",
+    "predicate": "RELEASED",
+    "object": "Mistral Large 3",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI",
+    "predicate": "RELEASED",
+    "object": "Ministral 3",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI",
+    "predicate": "RELEASED",
+    "object": "Devstral 2",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Mistral AI",
+    "predicate": "RELEASED",
+    "object": "Devstral Small 2",
+    "source": "Mistral AI"
+  },
+  {
+    "subject": "Devstral Small 2",
+    "predicate": "COMPETES_WITH",
+    "object": "Qwen 3 Coder Flash",
+    "source": "Mistral AI"
+  }
+]
